@@ -88,3 +88,7 @@ You will need a Vercel Blob store connected to the project — Vercel creates th
 ## Built by
 
 Antaricksh Dev — B.Tech CSE (AI & ML), Presidency University.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
