@@ -55,7 +55,7 @@ This project is a plain static site plus two Vercel serverless functions. No bui
 
 ```bash
 # 1. Clone it
-git clone https://github.com/mard69/Safenotes.git
+git clone https://github.com/ant4ricksh/Safenotes.git
 cd Safenotes
 
 # 2. Install the one dependency (@vercel/blob, used by the API functions)
